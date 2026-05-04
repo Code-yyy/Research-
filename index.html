@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Assisted IoMT Research Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">25-26j-045 Research</div>
+
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#domain" class="nav-link">Domain</a></li>
+        <li><a href="#milestones" class="nav-link">Milestones</a></li>
+        <li><a href="#documents" class="nav-link">Documents</a></li>
+        <li><a href="#slides" class="nav-link">Slides</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#references" class="nav-link">References</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content reveal">
+      <span class="hero-tag">Final Year Research Project</span>
+      <h1>AI-Assisted IoMT Network Attack Detection for Remote Patient Monitoring Systems</h1>
+      <p>
+        This research proposes an edge-based security framework for medical IoT environments by combining
+        secure communication, honeypot-based threat intelligence, lightweight AI-driven attack detection,
+        and automated mitigation for remote patient monitoring systems.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#domain" class="btn btn-primary">Explore Project</a>
+        <a href="#about" class="btn btn-outline">Meet the Team</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <h3 class="counter" data-target="4">0</h3>
+          <p>Main Components</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="counter" data-target="2">0</h3>
+          <p>Supervisors</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="counter" data-target="6">0</h3>
+          <p>Key Domains</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOMAIN -->
+  <section id="domain" class="section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Domain</h2>
+        <p>
+          This section presents the research background, identified gap, project problem,
+          objectives, methodology, and the technologies used in the proposed solution.
+        </p>
+      </div>
+
+      <div class="domain-grid">
+        <div class="card reveal">
+          <h3>Literature Survey</h3>
+          <p>
+            Existing literature shows that IoMT devices are highly vulnerable to cyberattacks due to
+            limited processing power, small memory capacity, and low energy resources. Many current
+            solutions focus only on detection or depend heavily on cloud-based processing.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Research Gap</h3>
+          <p>
+            There is a lack of practical edge-based solutions that combine secure communication,
+            local threat intelligence generation, lightweight detection, automated mitigation,
+            and secure local logging in one integrated framework for medical IoT systems.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Research Problem</h3>
+          <p>
+            Medical IoT devices used in remote patient monitoring are resource-constrained and exposed
+            to attacks such as unauthorized access, data theft, and denial-of-service attacks. Traditional
+            security solutions are often too heavy or too slow for real-time medical environments.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Research Objectives</h3>
+          <ul>
+            <li>Develop secure lightweight communication for IoMT devices.</li>
+            <li>Create a local edge honeypot to collect attack data.</li>
+            <li>Design a lightweight AI-based attack detection model.</li>
+            <li>Implement automated mitigation and secure local incident logging.</li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <h3>Methodology</h3>
+          <p>
+            The system uses ESP32-based IoMT devices and a Raspberry Pi gateway. Sensitive data is protected
+            using lightweight encryption. A local honeypot captures attack attempts, a lightweight model
+            detects suspicious traffic, and an SDN-inspired mitigation mechanism responds to threats while
+            preserving incident logs securely.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Technologies Used</h3>
+          <div class="tags">
+            <span>ESP32</span>
+            <span>Raspberry Pi</span>
+            <span>Python</span>
+            <span>TinyML </span>
+            <span>TensorFlow Lite</span>
+            <span>Flask</span>
+            <span>Scapy</span>
+            <span>Honeypot</span>
+            <span>RYU</span>
+            <span>PyCryptodome</span>
+            <span>Cryptographic Algorithms</span>
+            <span>mbedTLS</span>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MILESTONES -->
+  <section id="milestones" class="section alt-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Milestones</h2>
+        <p>
+          This section describes the major project assessments with dates, descriptions, and marks allocated.
+        </p>
+      </div>
+
+      <div class="filter-box reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="presentation">Presentations</button>
+        <button class="filter-btn" data-filter="document">Documents</button>
+        <button class="filter-btn" data-filter="final">Final</button>
+      </div>
+
+      <div class="milestone-grid">
+        <div class="milestone-card reveal" data-category="document">
+          <h3>Project Proposal</h3>
+          <p><strong>Date:</strong> May 2025</p>
+          <p><strong>Marks:</strong> 6%</p>
+          <p>Submission and evaluation of the initial project proposal and research idea.</p>
+        </div>
+
+        <div class="milestone-card reveal" data-category="presentation">
+          <h3>Progress Presentation 1</h3>
+          <p><strong>Date:</strong> July 2025</p>
+          <p><strong>Marks:</strong> 15%</p>
+          <p>Evaluation of literature review, domain understanding, and early system progress.</p>
+        </div>
+
+        <div class="milestone-card reveal" data-category="presentation">
+          <h3>Progress Presentation 2</h3>
+          <p><strong>Date:</strong> January 2026</p>
+          <p><strong>Marks:</strong> 18%</p>
+          <p>Assessment of advanced implementation, testing progress, and system integration.</p>
+        </div>
+
+        <div class="milestone-card reveal" data-category="final">
+          <h3>Final Assessment</h3>
+          <p><strong>Date:</strong> May 2026</p>
+          <p><strong>Marks:</strong> 19%</p>
+          <p>Final system demonstration, evaluation, and submission of the completed research work.</p>
+        </div>
+
+        <div class="milestone-card reveal" data-category="final">
+          <h3>Viva</h3>
+          <p><strong>Date:</strong> May 2026</p>
+          <p><strong>Marks:</strong> 20%</p>
+          <p>Individual and team-based oral evaluation of the research knowledge and contribution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCUMENTS -->
+  <section id="documents" class="section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Documents</h2>
+        <p>This section provides access to project-related documents and reports.</p>
+      </div>
+
+      <div class="resource-grid">
+
+        <div class="resource-card reveal">
+          <h3>TAF Document</h3>
+          <p>Topic Assessment Form document of the research project.</p>
+          <a href="https://mysliit-my.sharepoint.com/:b:/g/personal/it22327680_my_sliit_lk/IQAGPS4KQzG2QZTKYQqLDk-VAVpglQVig_DLQZDY2-op7Xk?e=9F23Aw" class="resource-link">View Document</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Proposal Document</h3>
+          <p>Detailed research proposal including domain background and methodology.</p>
+          <a href="https://mysliit.sharepoint.com/:f:/s/CDAPSubmissionCloud/IgAftlpCG_6FQ7spf26DGPKxAbNaZtW6M3iVpAEDXXV4H5g?e=JQ9SNE" class="resource-link">View Document</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Checklist Documents</h3>
+          <p>Progress-related supporting documents and evaluation records.</p>
+          <a href="https://mysliit-my.sharepoint.com/:b:/g/personal/it22327680_my_sliit_lk/IQDVQbV8lXPIR61DC96vXrM_AZUOOIxRiSzYKArumcg9bnk?e=Gu1v1c" class="resource-link">View Document 1</a>
+          <a href="https://mysliit-my.sharepoint.com/:b:/g/personal/it22327680_my_sliit_lk/IQC38RnE_iC2R5FE--LGZW2yAXUokfzWxaeBKc3Y56dfbmA?e=RORc2F" class="resource-link">View Document 2</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Final Report</h3>
+          <p>Final report draft of the research project.</p>
+          <a href="https://mysliit-my.sharepoint.com/:b:/g/personal/it22327680_my_sliit_lk/IQBlhDXMc-MYRYcppRRjKx2BAcPhSPT3vR8g1mjvo5HvVds?e=qcn7T5" class="resource-link">View Document</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Final Individual Reports</h3>
+          <p>Final individual reports of the research project.</p>
+          <a href="https://mysliit-my.sharepoint.com/:f:/g/personal/it22327680_my_sliit_lk/IgAWf8ydf9iPQqAGhX_i3dWpAThbOZSqqSi9cx1VXAxf-bY?e=mIS5Wm" class="resource-link">View Document</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Research Paper</h3>
+          <p>Final research paper.</p>
+          <a href="https://mysliit-my.sharepoint.com/:b:/g/personal/it22327680_my_sliit_lk/IQAddIspr0RrQ4hNykYZf5EOATSXPwcltHs_i6DhkCE_6gI?e=DZnh63" class="resource-link">View Document</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Logbook</h3>
+          <p>Logbook of the individual research components.</p>
+          <a href="https://mysliit-my.sharepoint.com/:f:/g/personal/it22327680_my_sliit_lk/IgCQ2zd3TmR7TK2pARbwGIikAQR0n1uz2ZYITd6g6Yluk8Q?e=sCoTRm" class="resource-link">View Document</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDES -->
+  <section id="slides" class="section alt-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Slides of Past Presentations</h2>
+        <p>This section contains the presentation slides used during each major evaluation stage.</p>
+      </div>
+
+      <div class="resource-grid">
+        <div class="resource-card reveal">
+          <h3>Proposal Presentation</h3>
+          <p>Slides used for the initial proposal presentation.</p>
+          <a href="https://mysliit-my.sharepoint.com/:p:/g/personal/it22327680_my_sliit_lk/IQBXQutx_K6NRbF3mYzvuTUoAdnO2JK4jvLlaRRkDThqtqw?e=641erL" class="resource-link">View Slides</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Progress Presentation 1</h3>
+          <p>Slides showing early progress and domain analysis.</p>
+          <a href="https://mysliit-my.sharepoint.com/:p:/g/personal/it22327680_my_sliit_lk/IQCN4WIycYLwRZ0nMxhRRLzRAf7PMLDxJQoUBv7-fr6mPxc?e=ImSgQQ" class="resource-link">View Slides</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Progress Presentation 2</h3>
+          <p>Slides showing implementation and testing progress.</p>
+          <a href="https://mysliit-my.sharepoint.com/:p:/g/personal/it22327680_my_sliit_lk/IQCEvN5TBalRQYepX9TQEVeZAbZ5FoaQpIOhPbPTZsl-RpM?e=NleA1D" class="resource-link">View Slides</a>
+        </div>
+
+        <div class="resource-card reveal">
+          <h3>Final Presentation</h3>
+          <p>Slides used to present the final solution and outcomes.</p>
+          <a href="#" class="resource-link">View Slides</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>About Us</h2>
+        <p>
+          Meet the research team, their role, and the academic supervisors who guided the project.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <img src="images/1.jpg" alt="Member 1">
+          <h3>Ahamed B. A. A.</h3>
+          <p><strong>Student ID:</strong> IT22316554</p>
+          <p><strong>Role:</strong> Automated Mitigation</p>
+          <p><strong>Email:</strong> afriahamed29@gmail.com</p>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="images/a.jpeg" alt="Member 2">
+          <h3>Punchihewa A.G.</h3>
+          <p><strong>Student ID:</strong> IT22327680</p>
+          <p><strong>Role:</strong> Lightweight IDS Model</p>
+          <p><strong>Email:</strong> ashan.punchihewa923@gmail.com</p>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="images/3.png" alt="Member 3">
+          <h3>Munasinghe D.N.</h3>
+          <p><strong>Student ID:</strong> IT22349842</p>
+          <p><strong>Role:</strong> Local Edge Honeypot</p>
+          <p><strong>Email:</strong> danukanuwan.m02@gmail.com</p>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="images/4.jpg" alt="Member 4">
+          <h3>Gunathilake M.D.S.V.</h3>
+          <p><strong>Student ID:</strong> IT22329806</p>
+          <p><strong>Role:</strong> Secure Communication</p>
+          <p><strong>Email:</strong> shalithavishwa@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="supervisor-wrapper reveal">
+        <div class="team-card no-hover supervisor-same-card">
+          <img src="images/k.jpg" alt="Supervisor">
+          <h3>Mr. Kanishka Yapa</h3>
+          <p><strong>Role:</strong> Supervisor</p>
+          <p><strong>Email:</strong> kanishka.y@sliit.lk</p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kanishka-yapa-46590924/">Visit Profile</a></p>
+        </div>
+
+        <div class="team-card no-hover supervisor-same-card">
+          <img src="images/d.png" alt="Co-Supervisor">
+          <h3>Mr. Deemantha Siriwardana</h3>
+          <p><strong>Role:</strong> Co-Supervisor</p>
+          <p><strong>Email:</strong> deemantha.s@sliit.lk</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERENCES -->
+<section id="references" class="section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <h2>References</h2>
+      <p>
+        This section lists the references used in the research project.
+      </p>
+    </div>
+
+    <div class="reference-list reveal">
+
+      <p>
+        [1] P. He et al., “A survey of internet of medical things: technology, application and future directions,” 
+        Digital Communications and Networks, 2024, doi: 10.1016/j.dcan.2024.11.013. 
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FAsurveyofinternetofmedicalthings%20technology%2Capplicationandfuture%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [2] M. Wazid, A. K. Das, J. J. P. C. Rodrigues, S. Shetty, and Y. Park, “IoMT Malware Detection 
+        Approaches: Analysis and Research Challenges,” IEEE Access, vol. 7, pp. 182459-182476, 2019.
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FIoMT%5FMalware%5FDetection%5FApproaches%5FAnalysis%5Fand%5FResearch%5FChallenges%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [3] T. Ford, E. Gamess, and C. Ogden, “Performance Evaluation of Different Raspberry Pi Models as 
+        MQTT Servers and Clients,” International Journal of Computer Networks & Communications, vol. 
+        14, pp. 1-18, 2022. 
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FPerformance%20Evaluation%20of%20Different%20Rasberry%20PI%20Models%20as%20MQTT%20Se%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [4] J. Areia et al., “IoMT-TrafficData: Dataset and Tools for Benchmarking Intrusion Detection in 
+        IoMT,” IEEE Access, 2023. 
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FIoMT%2DTrafficData%5FDataset%5Fand%5FTools%5Ffor%5FBenchmarking%5FIntrusion%5FDetection%5Fin%5FInternet%5Fof%5FMedical%5FThings%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [5] N. Faruqui et al., “SafetyMed: A Novel IoMT Intrusion Detection System Using CNN-LSTM 
+        Hybridization,” Electronics, vol. 12, no. 17, p. 3541, 2023. 
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FSafetyMed%20A%20Novel%20IoMT%20Intrusion%20Detection%20System%20Using%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [6] N. McKeown et al., “OpenFlow: Enabling Innovation in Campus Networks,” ACM SIGCOMM 
+        Computer Communication Review, vol. 38, no. 2, pp. 69-74, 2008.  
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FOpenFlow%20Enabling%20Innovation%20in%20Campus%20Networks%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p>
+        [7] A. Kolias, G. Kambourakis, A. Stavrou, and J. Voas, “DDoS in the IoT: Mirai and Other Botnets,” 
+        Computer, vol. 50, no. 7, pp. 80-84, 2017.  
+        <a href="https://mysliit-my.sharepoint.com/personal/it22327680_my_sliit_lk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References%2FDDoS%5Fin%5Fthe%5FIoT%5FMirai%5Fand%5FOther%5FBotnets%2Epdf&parent=%2Fpersonal%2Fit22327680%5Fmy%5Fsliit%5Flk%2FDocuments%2FResearch%20Website%2F9%2E%20References" target="_blank">View</a>
+      </p>
+
+      <p> 
+        <a href="https://mysliit-my.sharepoint.com/:f:/g/personal/it22327680_my_sliit_lk/IgDBsV6z_SJ9RqJ8u07OTUoPAU8xZVWWl1e6m9z2kgwGIWA?e=gKmdEO" target="_blank">View all references</a>
+      </p>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Contact Us</h2>
+        <p>Get in touch with the research group through the following contact details.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info card reveal">
+          <h3>General Contact Information</h3>
+          <p><strong>Phone:</strong> +94 70 277 8791</p>
+          <p><strong>Email:</strong> 2526j045@gmail.com</p>
+          <p><strong>Institution:</strong> Sri Lanka Institute of Information Technology</p>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <form 
+  class="contact-form reveal" 
+  id="contactForm"
+  action="https://formspree.io/f/mlgzjkjb"
+  method="POST"
+>
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <input type="text" name="subject" placeholder="Subject" required>
+
+  <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+  <button type="submit" class="btn btn-primary">Send Message</button>
+
+  <p id="formMessage" class="form-message"></p>
+</form>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 AI-Assisted IoMT Research Project | SLIIT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
